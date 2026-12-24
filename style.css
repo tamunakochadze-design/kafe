@@ -4,7 +4,7 @@ body{
     
     margin-bottom: 30px;
     padding:15px;
-    background-color:#273517 ;
+    background-color:#261909 ;
     margin: 0 auto;
 
 }
@@ -14,8 +14,9 @@ body{
 section{
     margin-bottom: 30px;
     padding: 20px;
-    background-color:#606c38 ;
+    background: linear-gradient(to bottom right, #2e1a05, #5c3311, #a66b2e, #d1a450, #f2d7a4, #fff5e1 ) ;
     text-align: center;
+    border-radius: 20px;
     
 }
 ul {
@@ -46,6 +47,7 @@ video{
         margin-bottom: 30px;
         background-color:#4d300f ;
         padding: 15px;
+        border-radius: 20px;
 
     }
     h2{
@@ -55,13 +57,13 @@ video{
        color:#4d300f ;
     }
 header{
-    color:#744815 ;
+    color:rgb(144, 128, 99) ;
     text-align: center;
 
 }
 
 a{
-    color: rgb(173, 156, 124);
+    color: rgb(144, 128, 99);
     text-decoration: none;
 }
 a:hover{
@@ -84,21 +86,55 @@ caption{
     margin-bottom: 10px;
 }
 footer{
-    background-color:#4d300f ;
+    background: linear-gradient(to bottom right, #2e1a05, #5c3311, #a66b2e, #d1a450, #f2d7a4, #fff5e1 ) ;
     padding: 10px;
     font-weight: bold;
     text-align: center;
 }
 aside{
-    background-color: #606c38;
+    background: linear-gradient(to bottom right, #2e1a05, #5c3311, #a66b2e, #d1a450, #f2d7a4, #fff5e1 ) ;
     padding: 15px;
     text-align: center;
+    margin-bottom: 30px;
+    border-radius: 20px;
 }
 .menuimage{
     width: 300px;
     height: 400px;
 }
 
-
-
+.bmulebi1{
+     border: 2px solid #261909;
+     padding: 10px;
+     width: 270px;
+     margin: 0 auto;
+     border-radius: 15px;
+     background-color: #261909;
+     margin-bottom: 10px;
+}
+.bmulebi2{
+    border: 2px solid #261909;
+    padding: 5px;
+    border-radius: 15px;
+    width: 400px;
+    margin: 0 auto;
+    background-color: #261909;
+    
+}
+.bmulebi3{
+    border: 2px solid #261909;
+     padding: 10px;
+     width: 270px;
+     margin: 0 auto;
+     border-radius: 15px;
+     background-color: #261909;
+     margin-bottom: 10px;
+}
+blockquote{
+    border-left: 7px solid #261909;
+    font-style: italic;
+    display: flex;
+    padding-left: 10px;
+   
+}
 
