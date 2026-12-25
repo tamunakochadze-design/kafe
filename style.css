@@ -4,8 +4,11 @@ body{
     
     margin-bottom: 30px;
     padding:15px;
-    background-color:#261909 ;
     margin: 0 auto;
+    background-image: url(images/media/background2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
 }
 .section3{
