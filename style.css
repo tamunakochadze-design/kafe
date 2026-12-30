@@ -35,10 +35,10 @@ img{
     border: 2px solid rgb(82, 67, 37);  
 }
 .images{
-    display: flex;
-   
-    
-    
+    display: flex;   
+}
+.menu{
+    text-transform: uppercase;
 }
 
 
